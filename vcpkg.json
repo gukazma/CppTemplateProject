@@ -1,0 +1,17 @@
+{
+  "name": "cpp-template-project",
+  "version-string": "0.1.0",
+  "builtin-baseline": "5d57f5a0a5469a23e005fc79a7c1814ab4fc967e",
+  "dependencies": [
+    "fmt",
+    "nlohmann-json"
+  ],
+  "features": {
+    "tests": {
+      "description": "Build tests",
+      "dependencies": [
+        "gtest"
+      ]
+    }
+  }
+}
